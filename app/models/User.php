@@ -24,6 +24,4 @@ class User {
         return $stmt->execute([$id]);
     }
 }
-$User = new User();
-$User->Delete(22);
 ?>
