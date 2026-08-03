@@ -8,5 +8,11 @@ class AuthController {
     {
         $this->modeluser = new User();
     }
+    function Login() {
+        if ($_SERVER['REQUEST_METHOD'] == "POST") {
+            echo "Login";
+        }
+        require __DIR__ . "/../views/auth/login.php";
+    }
 }
 ?>
