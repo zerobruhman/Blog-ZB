@@ -21,7 +21,15 @@ class User {
     public function Delete(int $id) {
         $query = "DELETE FROM Users WHERE id = ?";
         $stmt = $this->conn->prepare($query);
+        
         return $stmt->execute([$id]);
+    }
+    public function searchUserbyUsername(string $username) {
+        $query = "SELECT * FROM Users WHERE username = ?";
+        $stmt = $this->conn->prepare($query);
+        $stmt->execute([$username]);
+
+        return $stmt->fetch(PDO::FETCH_ASSOC);
     }
 }
 ?>

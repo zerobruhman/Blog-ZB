@@ -9,6 +9,8 @@ switch ($action) {
     case "login":
         $AuthController->Login();
         break;
+    case "main":
+        require __DIR__ . "/../app/views/main/home.php";
     default:
         $AuthController->Login();
         break;
