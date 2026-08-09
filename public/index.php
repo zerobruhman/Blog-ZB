@@ -1,7 +1,11 @@
 <?php
+session_start();
+
 require_once __DIR__ . "/../app/controllers/AuthController.php";
+require_once __DIR__ . "/../app/controllers/ArticleController.php";
 
 $AuthController = new AuthController();
+$ArticleController = new ArticleController();
 
 $action = $_GET['action'] ?? 'login';
 
@@ -13,7 +17,7 @@ switch ($action) {
         $AuthController->Register();
         break;
     case "main":
-        require __DIR__ . "/../app/views/main/home.php";
+        $ArticleController->index();
     default:
         $AuthController->Login();
         break;

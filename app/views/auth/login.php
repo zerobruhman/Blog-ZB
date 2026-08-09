@@ -7,6 +7,7 @@
 </head>
 <body>
     <form method="POST">
+        <p><b><?= $error ?? '' ?></b></p>
         <input type="text" name="username"> <br>
         <input type="password" name="password"> <br>
         <button type="submit">Login</button>
