@@ -27,12 +27,10 @@ class Database {
         ];
         try {
             $this->conn = new PDO($dsn, $this->username, $this->password, $options);
-            echo "Koneksi berhasil!";
         }
         catch (PDOException $error) {
             die("Koneksi Gagal: " . $error->getMessage());
         }
     }
 }
-$db = new Database();
 ?>
