@@ -16,8 +16,12 @@ switch ($action) {
     case "register":
         $AuthController->Register();
         break;
+    case "logout":
+        $AuthController->Logout();
+        break;
     case "main":
         $ArticleController->index();
+        break;
     default:
         $AuthController->Login();
         break;

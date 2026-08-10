@@ -7,6 +7,7 @@
 </head>
 <body>
     <b>BLOG POST DISINI</b>
+    <a href="index.php?action=logout">Logout</a>
     <p>Halo <?=  $_SESSION['username']?></p>
 </body>
 </html>
