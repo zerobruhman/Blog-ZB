@@ -6,8 +6,9 @@
     <title>Register</title>
 </head>
 <body>
-    <p><b><?= $error ?? '' ?></b></p>
     <form method="POST">
+        <p><b><?= $error ?? '' ?></b></p>
+        <?= CSRF::Field() ?>
         <input type="text" name="username"> <br>
         <input type="password" name="password"> <br>
         <button type="submit">Register</button>

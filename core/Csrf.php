@@ -1,5 +1,5 @@
 <?php
-class Csrf {
+class CSRF {
     public static function GenerateToken() {
         if (!isset($_SESSION['csrf_token'])) {
             $_SESSION['csrf_token'] == bin2hex(random_bytes(32));

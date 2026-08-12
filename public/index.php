@@ -1,6 +1,8 @@
 <?php
 session_start();
 
+require_once __DIR__ . "/../core/Csrf.php";
+
 require_once __DIR__ . "/../app/controllers/AuthController.php";
 require_once __DIR__ . "/../app/controllers/ArticleController.php";
 
