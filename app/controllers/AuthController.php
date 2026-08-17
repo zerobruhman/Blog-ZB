@@ -11,6 +11,7 @@ class AuthController {
     public function Login() {
         $error = null;
         if ($_SERVER['REQUEST_METHOD'] == "POST") {
+            CSRF::VerifyToken();
             $username = $_POST['username'] ?? '';
             $password = $_POST['password'] ?? '';
             
@@ -26,6 +27,7 @@ class AuthController {
     public function Register() {
         $error = null;
         if ($_SERVER['REQUEST_METHOD'] == "POST") {
+            CSRF::VerifyToken();
             $username = $_POST['username'] ?? '';
             $password = $_POST['password'] ?? '';
 
