@@ -19,8 +19,13 @@ class Article {
             ":user_id" => $user_id
         ]);
         return $this->conn->lastInsertId();
+    }
+    public function Delete(int $id) {
+        $query = "DELETE FROM Artikel WHERE id = ?";
+        $stmt = $this->conn->prepare($query);
+        return $stmt->execute([$id]);
     }    
 }
 $Article = new Article();
-echo $Article->Insert("Sugionno", "No way", "Kucing", 1)
+$Article->Delete(2);
 ?>
